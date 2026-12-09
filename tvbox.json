@@ -2,86 +2,6 @@
  "sites": [
   {
    "key": "cms01",
-   "name": "🎬360 资源",
-   "type": 1,
-   "api": "https://360zyzz.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "cms02",
-   "name": "🎬最大资源",
-   "type": 1,
-   "api": "https://api.zuidapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "cms03",
-   "name": "🎬非凡资源",
-   "type": 1,
-   "api": "https://api.ffzyapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "cms04",
-   "name": "🎬百度云zy",
-   "type": 1,
-   "api": "https://api.apibdzy.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "cms05",
-   "name": "🎬-爱奇艺-",
-   "type": 1,
-   "api": "https://iqiyizyapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "cms06",
-   "name": "🎬红牛资源",
-   "type": 1,
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "cms07",
-   "name": "🎬魔都资源",
-   "type": 1,
-   "api": "https://www.mdzyapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "cms08",
-   "name": "🎬光速资源",
-   "type": 1,
-   "api": "https://api.guangsuapi.com/api.php/provide/vod",
-   "searchable": 1,
-   "quickSearch": 1,
-   "filterable": 1,
-   "ext": ""
-  },
-  {
-   "key": "cms09",
    "name": "🎬金鹰点播",
    "type": 1,
    "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
@@ -91,7 +11,37 @@
    "ext": ""
   },
   {
-   "key": "cms10",
+   "key": "cms02",
+   "name": "🎬魔都资源",
+   "type": 1,
+   "api": "https://www.mdzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "cms03",
+   "name": "🎬iKun资源",
+   "type": 1,
+   "api": "https://ikunzyapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "cms04",
+   "name": "🎬红牛资源",
+   "type": 1,
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "cms05",
    "name": "🎬魔都动漫",
    "type": 1,
    "api": "https://caiji.moduapi.cc/api.php/provide/vod",
@@ -101,10 +51,30 @@
    "ext": ""
   },
   {
-   "key": "cms11",
-   "name": "🎬豪华资源",
+   "key": "cms06",
+   "name": "🎬360 资源",
    "type": 1,
-   "api": "https://hhzyapi.com/api.php/provide/vod",
+   "api": "https://360zyzz.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "cms07",
+   "name": "🎬如意资源",
+   "type": 1,
+   "api": "https://cj.rycjapi.com/api.php/provide/vod",
+   "searchable": 1,
+   "quickSearch": 1,
+   "filterable": 1,
+   "ext": ""
+  },
+  {
+   "key": "cms08",
+   "name": "🎬-爱奇艺-",
+   "type": 1,
+   "api": "https://iqiyizyapi.com/api.php/provide/vod",
    "searchable": 1,
    "quickSearch": 1,
    "filterable": 1,
