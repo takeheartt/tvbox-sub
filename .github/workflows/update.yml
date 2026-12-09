@@ -1,8 +1,7 @@
-name: 更新 TVBox 订阅
+name: 更新 TVBox 订阅（手动备份）
 
+# 定时更新已交给 Gitee Go（国内机房网络实测），这里只保留手动触发作为备份
 on:
-  schedule:
-    - cron: '0 12 * * *'   # UTC 12:00 = 北京时间 20:00
   workflow_dispatch:
 
 permissions:
@@ -29,7 +28,7 @@ jobs:
           if git diff --cached --quiet; then
             echo "内容无变化，跳过提交"
           else
-            git commit -m "自动更新 $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git commit -m "手动更新 $(date -u '+%Y-%m-%d %H:%M UTC')"
             git push
           fi
 
