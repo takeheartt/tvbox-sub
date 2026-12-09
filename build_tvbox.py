@@ -35,6 +35,32 @@ def get(url, timeout=20, headers=None, limit=None):
         return r.status, r.read() if limit is None else r.read(limit)
 
 
+CACHE = os.path.join(HERE, "cache")
+
+
+def fetch_json(url, cache_name, attempts=3):
+    """带重试 + 本地缓存兜底：源站偶发 5xx/超时时不会把整份订阅清零"""
+    os.makedirs(CACHE, exist_ok=True)
+    cp = os.path.join(CACHE, cache_name)
+    for i in range(attempts):
+        try:
+            _, body = get(url, timeout=25)
+            txt = body.decode("utf-8", "ignore")
+            data = json.loads(txt)
+            with open(cp, "w", encoding="utf-8") as f:
+                f.write(txt)
+            return data
+        except Exception as e:
+            print(f"[warn] {cache_name} 第{i+1}次拉取失败: {type(e).__name__}", file=sys.stderr)
+            if i + 1 < attempts:
+                time.sleep(3 + 3 * i)
+    if os.path.isfile(cp):
+        print(f"[warn] {cache_name} 使用本地缓存兜底", file=sys.stderr)
+        with open(cp, encoding="utf-8") as f:
+            return json.load(f)
+    raise RuntimeError(f"{cache_name} 三次拉取均失败且无缓存")
+
+
 def banned(name, api):
     if api in PAN_API:
         return True
@@ -47,8 +73,7 @@ def load_sources():
 
     # 源1：CMS 接口
     try:
-        _, body = get(SRC1)
-        j = json.loads(body.decode("utf-8", "ignore"))
+        j = fetch_json(SRC1, "src1.json")
         for _, v in (j.get("api_site") or {}).items():
             api = v.get("api", "")
             m = re.search(r"[?&]url=(.+)$", api)
@@ -61,8 +86,7 @@ def load_sources():
     # 源2：spider 站点 + 公共部分
     tail = {"lives": [], "parses": [], "doh": [], "rules": [], "spider": ""}
     try:
-        _, body = get(SRC2)
-        j = json.loads(body.decode("utf-8", "ignore"))
+        j = fetch_json(SRC2, "src2.json")
         tail["spider"] = j.get("spider", "")
         for s in j.get("sites", []):
             if s.get("type") != 3:
@@ -114,7 +138,20 @@ def check_spider(spider):
         return False, f"jar 下载失败 {type(e).__name__}"
 
 
-def test_cms(it, word="庆余年"):
+def test_cms(it, word="庆余年", attempts=3):
+    last = None
+    for i in range(attempts):
+        r = _test_cms_once(it, word)
+        if r["ok"]:
+            return r
+        last = r
+        if i + 1 < attempts:
+            time.sleep(2 + 2 * i)   # 网络抖动 / 海外 IP 偶发 403 时重试
+    last["reason"] += f"（重试{attempts}次）"
+    return last
+
+
+def _test_cms_once(it, word):
     api = it["api"].rstrip("?&")
     url = f"{api}?ac=videolist&wd={urllib.parse.quote(word)}"
     t0 = time.time()
@@ -172,6 +209,9 @@ def build():
 
     cms = [i for i in kept if i["type"] == 1]
     spd = [i for i in kept if i["type"] == 3]
+
+    if not cms:
+        sys.exit("源1 一个 CMS 接口都没拿到，保留上一版 tvbox.json 不覆盖")
 
     results = []
     with ThreadPoolExecutor(max_workers=10) as ex:
