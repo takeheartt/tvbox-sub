@@ -106,6 +106,11 @@ def main():
         data = f.read()
     put("tvbox.json", data, f"自动更新 {time.strftime('%Y-%m-%d %H:%M')}")
 
+    logp = os.path.join(HERE, "build.log")
+    if os.path.isfile(logp) and os.path.getsize(logp) < 200_000:
+        with open(logp, "rb") as f:
+            put("build.log", f.read(), "构建日志")
+
     raw = f"https://gitee.com/{owner}/{REPO_NAME}/raw/{branch}/tvbox.json"
     with open(CONF, "w", encoding="utf-8") as f:
         json.dump({"owner": owner, "repo": REPO_NAME, "branch": branch, "raw": raw}, f, ensure_ascii=False, indent=1)
