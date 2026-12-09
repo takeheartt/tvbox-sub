@@ -1,12 +1,12 @@
 {
- "generated_at": "2026-12-09 02:17:30",
+ "generated_at": "2026-12-09 03:01:53",
  "sources": {
   "jin18": "https://pz.v88.qzz.io?format=1&source=jin18",
   "aowu": "https://9763.kstore.vip/aowu.json"
  },
  "spider": {
   "ok": true,
-  "note": "jar 可用 22 KB / 1388ms"
+  "note": "jar 可用 22 KB / 1267ms"
  },
  "total_merged": 114,
  "dropped": [
@@ -83,13 +83,22 @@
  ],
  "valid": [
   {
+   "name": "🎬红牛资源",
+   "api": "https://www.hongniuzy2.com/api.php/provide/vod",
+   "type": 1,
+   "origin": "jin18",
+   "ok": true,
+   "reason": "直链可访问",
+   "latency": 160
+  },
+  {
    "name": "🎬金鹰点播",
    "api": "https://jyzyapi.com/provide/vod/from/jinyingyun/at/json",
    "type": 1,
    "origin": "jin18",
    "ok": true,
    "reason": "直链可访问",
-   "latency": 91
+   "latency": 218
   },
   {
    "name": "🎬魔都资源",
@@ -98,7 +107,7 @@
    "origin": "jin18",
    "ok": true,
    "reason": "m3u8 可播",
-   "latency": 181
+   "latency": 299
   },
   {
    "name": "🎬iKun资源",
@@ -107,25 +116,7 @@
    "origin": "jin18",
    "ok": true,
    "reason": "m3u8 可播",
-   "latency": 198
-  },
-  {
-   "name": "🎬红牛资源",
-   "api": "https://www.hongniuzy2.com/api.php/provide/vod",
-   "type": 1,
-   "origin": "jin18",
-   "ok": true,
-   "reason": "直链可访问",
-   "latency": 215
-  },
-  {
-   "name": "🎬魔都动漫",
-   "api": "https://caiji.moduapi.cc/api.php/provide/vod",
-   "type": 1,
-   "origin": "jin18",
-   "ok": true,
-   "reason": "m3u8 可播",
-   "latency": 235
+   "latency": 311
   },
   {
    "name": "🎬360 资源",
@@ -134,7 +125,43 @@
    "origin": "jin18",
    "ok": true,
    "reason": "m3u8 可播",
-   "latency": 246
+   "latency": 321
+  },
+  {
+   "name": "🎬魔都动漫",
+   "api": "https://caiji.moduapi.cc/api.php/provide/vod",
+   "type": 1,
+   "origin": "jin18",
+   "ok": true,
+   "reason": "m3u8 可播",
+   "latency": 370
+  },
+  {
+   "name": "🎬暴风资源",
+   "api": "https://bfzyapi.com/api.php/provide/vod",
+   "type": 1,
+   "origin": "jin18",
+   "ok": true,
+   "reason": "m3u8 可播",
+   "latency": 794
+  },
+  {
+   "name": "🎬百度云zy",
+   "api": "https://api.apibdzy.com/api.php/provide/vod",
+   "type": 1,
+   "origin": "jin18",
+   "ok": true,
+   "reason": "m3u8 可播",
+   "latency": 921
+  },
+  {
+   "name": "🎬量子资源",
+   "api": "https://cj.lzcaiji.com/api.php/provide/vod",
+   "type": 1,
+   "origin": "jin18",
+   "ok": true,
+   "reason": "直链可访问",
+   "latency": 1703
   },
   {
    "name": "🎬如意资源",
@@ -143,7 +170,7 @@
    "origin": "jin18",
    "ok": true,
    "reason": "m3u8 可播",
-   "latency": 1538
+   "latency": 1853
   },
   {
    "name": "🎬-爱奇艺-",
@@ -152,7 +179,7 @@
    "origin": "jin18",
    "ok": true,
    "reason": "m3u8 可播",
-   "latency": 2381
+   "latency": 2425
   },
   {
    "name": "🔥┃豆瓣┃主线：http://嗷呜.cc/tv",
@@ -1508,7 +1535,7 @@
    "origin": "jin18",
    "ok": false,
    "reason": "接口异常 URLError（重试3次）",
-   "latency": 105
+   "latency": 33
   },
   {
    "name": "🎬茅台资源",
@@ -1517,7 +1544,7 @@
    "origin": "jin18",
    "ok": false,
    "reason": "搜索无结果（重试3次）",
-   "latency": 882
+   "latency": 732
   },
   {
    "name": "🎬卧龙资源",
@@ -1526,7 +1553,7 @@
    "origin": "jin18",
    "ok": false,
    "reason": "返回非 JSON（重试3次）",
-   "latency": 760
+   "latency": 628
   },
   {
    "name": "🎬电影天堂",
@@ -1535,7 +1562,7 @@
    "origin": "jin18",
    "ok": false,
    "reason": "播放地址打不开 HTTPError（重试3次）",
-   "latency": 129
+   "latency": 288
   },
   {
    "name": "🎬猫眼资源",
@@ -1544,16 +1571,7 @@
    "origin": "jin18",
    "ok": false,
    "reason": "播放地址打不开 URLError（重试3次）",
-   "latency": 602
-  },
-  {
-   "name": "🎬量子资源",
-   "api": "https://cj.lzcaiji.com/api.php/provide/vod",
-   "type": 1,
-   "origin": "jin18",
-   "ok": false,
-   "reason": "播放地址打不开 HTTPError（重试3次）",
-   "latency": 1051
+   "latency": 741
   },
   {
    "name": "🎬极速资源",
@@ -1562,7 +1580,7 @@
    "origin": "jin18",
    "ok": false,
    "reason": "接口异常 HTTPError（重试3次）",
-   "latency": 37
+   "latency": 56
   },
   {
    "name": "🎬非凡资源",
@@ -1571,16 +1589,7 @@
    "origin": "jin18",
    "ok": false,
    "reason": "播放地址打不开 HTTPError（重试3次）",
-   "latency": 246
-  },
-  {
-   "name": "🎬暴风资源",
-   "api": "https://bfzyapi.com/api.php/provide/vod",
-   "type": 1,
-   "origin": "jin18",
-   "ok": false,
-   "reason": "播放地址打不开 HTTPError（重试3次）",
-   "latency": 62
+   "latency": 688
   },
   {
    "name": "🎬最大资源",
@@ -1589,7 +1598,7 @@
    "origin": "jin18",
    "ok": false,
    "reason": "播放地址打不开 HTTPError（重试3次）",
-   "latency": 60
+   "latency": 80
   },
   {
    "name": "🎬无尽资源",
@@ -1598,7 +1607,7 @@
    "origin": "jin18",
    "ok": false,
    "reason": "播放地址打不开 HTTPError（重试3次）",
-   "latency": 84
+   "latency": 215
   },
   {
    "name": "🎬新浪资源",
@@ -1607,7 +1616,7 @@
    "origin": "jin18",
    "ok": false,
    "reason": "播放地址打不开 RemoteDisconnected（重试3次）",
-   "latency": 231
+   "latency": 156
   },
   {
    "name": "🎬旺旺资源",
@@ -1616,7 +1625,7 @@
    "origin": "jin18",
    "ok": false,
    "reason": "返回非 JSON（重试3次）",
-   "latency": 432
+   "latency": 514
   },
   {
    "name": "🎬速播资源",
@@ -1625,7 +1634,7 @@
    "origin": "jin18",
    "ok": false,
    "reason": "播放地址打不开 RemoteDisconnected（重试3次）",
-   "latency": 244
+   "latency": 324
   },
   {
    "name": "🎬飘零资源",
@@ -1634,7 +1643,7 @@
    "origin": "jin18",
    "ok": false,
    "reason": "接口异常 HTTPError（重试3次）",
-   "latency": 51
+   "latency": 45
   },
   {
    "name": "🎬U酷影视",
@@ -1643,7 +1652,7 @@
    "origin": "jin18",
    "ok": false,
    "reason": "播放地址打不开 HTTPError（重试3次）",
-   "latency": 70
+   "latency": 334
   },
   {
    "name": "🎬光速资源",
@@ -1652,7 +1661,7 @@
    "origin": "jin18",
    "ok": false,
    "reason": "播放地址打不开 RemoteDisconnected（重试3次）",
-   "latency": 55
+   "latency": 71
   },
   {
    "name": "🎬豪华资源",
@@ -1661,16 +1670,7 @@
    "origin": "jin18",
    "ok": false,
    "reason": "播放地址打不开 RemoteDisconnected（重试3次）",
-   "latency": 69
-  },
-  {
-   "name": "🎬百度云zy",
-   "api": "https://api.apibdzy.com/api.php/provide/vod",
-   "type": 1,
-   "origin": "jin18",
-   "ok": false,
-   "reason": "播放地址打不开 HTTPError（重试3次）",
-   "latency": 798
+   "latency": 65
   },
   {
    "name": "🎬艾旦影视",
@@ -1679,7 +1679,7 @@
    "origin": "jin18",
    "ok": false,
    "reason": "播放地址打不开 URLError（重试3次）",
-   "latency": 2404
+   "latency": 2816
   }
  ]
 }
